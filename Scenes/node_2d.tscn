@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cchxvryxdvkvu"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_left = 319.0
+offset_top = 212.0
+offset_right = 502.0
+offset_bottom = 245.0
+text = "
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
