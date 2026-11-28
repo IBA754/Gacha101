@@ -1,14 +1,26 @@
-[gd_scene format=3 uid="uid://cchxvryxdvkvu"]
+[gd_scene load_steps=2 format=3 uid="uid://cchxvryxdvkvu"]
+
+[ext_resource type="Script" path="res://Scripts/main.gd" id="1_p87y2"]
 
 [node name="main" type="Node2D"]
+position = Vector2(560, 304)
+script = ExtResource("1_p87y2")
 
 [node name="Label" type="Label" parent="."]
-offset_left = 319.0
-offset_top = 212.0
-offset_right = 502.0
-offset_bottom = 245.0
-text = "
-"
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -209.0
+offset_top = -126.0
+offset_right = 209.0
+offset_bottom = 126.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 25
+text = "Label"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
