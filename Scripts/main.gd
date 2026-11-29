@@ -1,6 +1,7 @@
 extends Node
 
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$Label.text = "Test 101"
@@ -8,6 +9,7 @@ func _ready() -> void:
 
 
 func _input(event: InputEvent) -> void:
+	var size = $Label.get_theme_font_size("font_size")
 	if event.is_action_pressed("Space") and $Label.modulate == Color.CYAN:
 		$Label.modulate = Color.YELLOW
 		
@@ -18,10 +20,10 @@ func _input(event: InputEvent) -> void:
 		$Label.modulate = Color.CYAN
 	
 	if event.is_action_pressed("W"):
-		$Label.add_theme_font_size_override("font_size",$Label.get_theme_font_size("font_size") + 10)
+		$Label.add_theme_font_size_override("font_size", size + 10)
 	
 	if event.is_action_pressed("S"):
-		$Label.add_theme_font_size_override("font_size",$Label.get_theme_font_size("font_size") - 10)
+		$Label.add_theme_font_size_override("font_size", size - 10)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
