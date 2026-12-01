@@ -2,13 +2,13 @@ extends Node
 
 const ItemsDb = preload("res://Scripts/ItemsDB.gd")
 
-var colors = [Color.CYAN, Color.MAGENTA , Color.YELLOW]
-var test = {"title": "Devine Intervention", "rarity": 3}
-# Called when the node enters the scene tree for the first time.
+var animations := Animations.new()
+
 func _ready() -> void:
 	$Label.text = "Click Space"
 	$Label.modulate = Color.GREEN
 	$Label2.text = ""
+	add_child(animations)
 
 func _input(event: InputEvent) -> void:
 	var roll = randf()
@@ -20,6 +20,8 @@ func _input(event: InputEvent) -> void:
 	var rng6 = randi_range(0,2)
 	
 	if event.is_action_pressed("Space") and (roll <= 0.6):
+		animations.roll_anim($Label)
+		await get_tree().create_timer(2.5).timeout
 		$Label.modulate = Color.DARK_GRAY
 		$Label.text = ItemsDb.Items["COMMON"][rng1]
 		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["COMMON"][rng1]) == false:
@@ -30,6 +32,8 @@ func _input(event: InputEvent) -> void:
 			$Label2.text = ""
 		
 	elif event.is_action_pressed("Space") and (roll <= 0.8) :
+		animations.roll_anim($Label)
+		await get_tree().create_timer(2.5).timeout
 		$Label.modulate = Color.GREEN
 		$Label.text = ItemsDb.Items["UNCOMMON"][rng2]
 		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["UNCOMMON"][rng2]) == false:
@@ -40,6 +44,8 @@ func _input(event: InputEvent) -> void:
 			$Label2.text = ""
 		
 	elif event.is_action_pressed("Space") and (roll <= 0.9) :
+		animations.roll_anim($Label)
+		await get_tree().create_timer(2.5).timeout
 		$Label.modulate = Color.BLUE
 		$Label.text = ItemsDb.Items["RARE"][rng3]
 		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["RARE"][rng3]) == false:
@@ -50,6 +56,8 @@ func _input(event: InputEvent) -> void:
 			$Label2.text = ""
 		
 	elif event.is_action_pressed("Space") and (roll <= 0.96) :
+		animations.roll_anim($Label)
+		await get_tree().create_timer(2.5).timeout
 		$Label.modulate = Color.PURPLE
 		$Label.text = ItemsDb.Items["EPIC"][rng4]
 		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["EPIC"][rng4]) == false:
@@ -60,6 +68,8 @@ func _input(event: InputEvent) -> void:
 			$Label2.text = ""
 		
 	elif event.is_action_pressed("Space") and (roll <= 0.99) :
+		animations.roll_anim($Label)
+		await get_tree().create_timer(2.5).timeout
 		$Label.modulate = Color.GOLD
 		$Label.text = ItemsDb.Items["LEGENDARY"][rng5]
 		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["LEGENDARY"][rng5]) == false:
@@ -70,6 +80,8 @@ func _input(event: InputEvent) -> void:
 			$Label2.text = ""
 		
 	elif event.is_action_pressed("Space") and roll > 0.99:
+		animations.roll_anim($Label)
+		await get_tree().create_timer(2.5).timeout
 		$Label.modulate = Color.RED
 		$Label.text = ItemsDb.Items["MYTHIC"][rng6]
 		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["MYTHIC"][rng6]) == false:
