@@ -1,10 +1,10 @@
 [gd_scene load_steps=6 format=3 uid="uid://cchxvryxdvkvu"]
 
 [ext_resource type="Script" path="res://Scripts/main.gd" id="1_p87y2"]
-[ext_resource type="AudioStream" uid="uid://ddnd27iw2ycv" path="res://Resources/Ding - Sound Effect (HD).mp3" id="2_tx02i"]
-[ext_resource type="AudioStream" uid="uid://uo5vjmcempi7" path="res://Resources/Lucky wheel spin sound effect.mp3" id="3_efyyk"]
-[ext_resource type="AudioStream" uid="uid://bfnpn0kaqy0bu" path="res://Resources/Achievement notification Bling Sound Effect Arcade 16-Bit Retro Game Reward SFX.mp3" id="3_hq3ta"]
-[ext_resource type="AudioStream" uid="uid://c26gxhlnyxaq4" path="res://Resources/ACHIEVEMENT SOUND EFFECT - FREE.mp3" id="4_o26uh"]
+[ext_resource type="AudioStream" uid="uid://ddnd27iw2ycv" path="res://Resources/sounds/Ding - Sound Effect (HD).mp3" id="2_tx02i"]
+[ext_resource type="AudioStream" uid="uid://uo5vjmcempi7" path="res://Resources/sounds/Lucky wheel spin sound effect.mp3" id="3_efyyk"]
+[ext_resource type="AudioStream" uid="uid://bfnpn0kaqy0bu" path="res://Resources/sounds/Achievement notification Bling Sound Effect Arcade 16-Bit Retro Game Reward SFX.mp3" id="3_hq3ta"]
+[ext_resource type="AudioStream" uid="uid://c26gxhlnyxaq4" path="res://Resources/sounds/ACHIEVEMENT SOUND EFFECT - FREE.mp3" id="4_o26uh"]
 
 [node name="main" type="Node2D"]
 position = Vector2(560, 304)
@@ -52,8 +52,7 @@ grow_horizontal = 2
 grow_vertical = 0
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 30
-text = "Congratulations!
- You found a new GREAT Item!"
+text = "Congratulations!"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true

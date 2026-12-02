@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bfnpn0kaqy0bu"
+path="res://.godot/imported/Achievement notification Bling Sound Effect Arcade 16-Bit Retro Game Reward SFX.mp3-15ea33e698b194933e463e7c388fcf8f.mp3str"
+
+[deps]
+
+source_file="res://Resources/sounds/Achievement notification Bling Sound Effect Arcade 16-Bit Retro Game Reward SFX.mp3"
+dest_files=["res://.godot/imported/Achievement notification Bling Sound Effect Arcade 16-Bit Retro Game Reward SFX.mp3-15ea33e698b194933e463e7c388fcf8f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

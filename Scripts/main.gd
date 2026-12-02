@@ -9,18 +9,18 @@ var animations := Animations.new()
 
 func _ready() -> void:
 	$Label.text = "Click Space"
-	$Label.modulate = Color.GREEN
+	$Label.modulate = Color.WHITE
 	$Label2.text = ""
 	add_child(animations)
 
 func _input(event: InputEvent) -> void:
 	var roll = randf()
 	var rng1 = randi_range(0,6)
-	var rng2 = randi_range(0,3)
-	var rng3 = randi_range(0,6)
-	var rng4 = randi_range(0,4)
-	var rng5 = randi_range(0,5)
-	var rng6 = randi_range(0,2)
+	var rng2 = randi_range(0,5)
+	var rng3 = randi_range(0,3)
+	var rng4 = randi_range(0,10)
+	var rng5 = randi_range(0,13)
+	var rng6 = randi_range(0,4)
 	
 	if event.is_action_pressed("Space") and (roll <= 0.6):
 		animations.roll_anim($Label,audio3)
@@ -65,11 +65,11 @@ func _input(event: InputEvent) -> void:
 		animations.roll_anim($Label,audio3)
 		await get_tree().create_timer(2.5).timeout
 		audio.play()
-		$Label.modulate = Color.PURPLE
-		$Label.text = ItemsDb.Items["EPIC"][rng4]
-		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["EPIC"][rng4]) == false:
+		$Label.modulate = Color.GOLD
+		$Label.text = ItemsDb.Items["LEGENDARY"][rng4]
+		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["LEGENDARY"][rng4]) == false:
 			animations.new_anim($Label2,true,audio1,audio2)
-			var dict = {"title" : ItemsDb.Items["EPIC"][rng4] , "rarity" : 3}
+			var dict = {"title" : ItemsDb.Items["LEGENDARY"][rng4] , "rarity" : 3}
 			Files.file_save("user://collactables.json1",dict)
 		else:
 			$Label2.text = ""
@@ -78,11 +78,11 @@ func _input(event: InputEvent) -> void:
 		animations.roll_anim($Label,audio3)
 		await get_tree().create_timer(2.5).timeout
 		audio.play()
-		$Label.modulate = Color.GOLD
-		$Label.text = ItemsDb.Items["LEGENDARY"][rng5]
-		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["LEGENDARY"][rng5]) == false:
+		$Label.modulate = Color.RED
+		$Label.text = ItemsDb.Items["MYTHIC"][rng5]
+		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["MYTHIC"][rng5]) == false:
 			animations.new_anim($Label2,true,audio1,audio2)
-			var dict = {"title" : ItemsDb.Items["LEGENDARY"][rng5] , "rarity" : 4}
+			var dict = {"title" : ItemsDb.Items["MYTHIC"][rng5] , "rarity" : 4}
 			Files.file_save("user://collactables.json1",dict)
 		else:
 			$Label2.text = ""
@@ -91,11 +91,11 @@ func _input(event: InputEvent) -> void:
 		animations.roll_anim($Label,audio3)
 		await get_tree().create_timer(2.5).timeout
 		audio.play()
-		$Label.modulate = Color.RED
-		$Label.text = ItemsDb.Items["MYTHIC"][rng6]
-		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["MYTHIC"][rng6]) == false:
+		$Label.modulate = Color.PURPLE
+		$Label.text = ItemsDb.Items["SPECIAL"][rng6]
+		if Files.file_exist("user://collactables.json1","title",ItemsDb.Items["SPECIAL"][rng6]) == false:
 			animations.new_anim($Label2,true,audio1,audio2)
-			var dict = {"title" : ItemsDb.Items["MYTHIC"][rng6] , "rarity" : 5}
+			var dict = {"title" : ItemsDb.Items["SPECIAL"][rng6] , "rarity" : 5}
 			Files.file_save("user://collactables.json1",dict)
 		else:
 			$Label2.text = ""

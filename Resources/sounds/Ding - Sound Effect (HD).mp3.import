@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ddnd27iw2ycv"
+path="res://.godot/imported/Ding - Sound Effect (HD).mp3-9753284c14708d8baa8b3c73f4a1309c.mp3str"
+
+[deps]
+
+source_file="res://Resources/sounds/Ding - Sound Effect (HD).mp3"
+dest_files=["res://.godot/imported/Ding - Sound Effect (HD).mp3-9753284c14708d8baa8b3c73f4a1309c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
