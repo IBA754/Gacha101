@@ -107,4 +107,4 @@ func _on_button_pressed() -> void:
 	Files.file_reset("user://collactables.json1")
 
 func _on_button_2_pressed() -> void:
-	Files.file_load("user://collactables.json1")
+	get_tree().change_scene_to_file("res://Scenes/Collection.tscn")
