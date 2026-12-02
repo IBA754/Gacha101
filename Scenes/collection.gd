@@ -24,6 +24,7 @@ func _ready() -> void:
 			if Files.file_exist(path,"title",title) == true:
 				tex.texture = load(ItemsDb.CollItemsTxtr[rarity][i])
 				lab.text = str(title)
+				$ProgressBar.value += 1
 			elif Files.file_exist(path,"title",title) == false:
 				tex.texture = load(ItemsDb.UnCollItemsTxtr[rarity][i])
 				lab.text = "?????"
