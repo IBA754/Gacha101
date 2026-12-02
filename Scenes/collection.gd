@@ -7,9 +7,6 @@ const path = "user://collectables.json1"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	print("Save path: ", ProjectSettings.globalize_path(path))
-	print("File contents: ", FileAccess.get_file_as_string(path))
-	print("Yeti found? ", Files.file_exist(path, "title", "Yeti"))
 	for rarity in ItemsDb.Items:
 		var items = ItemsDb.Items[rarity]
 		for i in items.size():
