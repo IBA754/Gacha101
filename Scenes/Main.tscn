@@ -1,16 +1,16 @@
-[gd_scene load_steps=6 format=3 uid="uid://cchxvryxdvkvu"]
+[gd_scene format=3 uid="uid://cchxvryxdvkvu"]
 
-[ext_resource type="Script" path="res://Scripts/main.gd" id="1_p87y2"]
+[ext_resource type="Script" uid="uid://bj6sbe12mog50" path="res://Scripts/main.gd" id="1_p87y2"]
 [ext_resource type="AudioStream" uid="uid://ddnd27iw2ycv" path="res://Resources/sounds/Ding - Sound Effect (HD).mp3" id="2_tx02i"]
 [ext_resource type="AudioStream" uid="uid://uo5vjmcempi7" path="res://Resources/sounds/Lucky wheel spin sound effect.mp3" id="3_efyyk"]
 [ext_resource type="AudioStream" uid="uid://bfnpn0kaqy0bu" path="res://Resources/sounds/Achievement notification Bling Sound Effect Arcade 16-Bit Retro Game Reward SFX.mp3" id="3_hq3ta"]
 [ext_resource type="AudioStream" uid="uid://c26gxhlnyxaq4" path="res://Resources/sounds/ACHIEVEMENT SOUND EFFECT - FREE.mp3" id="4_o26uh"]
 
-[node name="main" type="Node2D"]
+[node name="main" type="Node2D" unique_id=2115190454]
 position = Vector2(560, 304)
 script = ExtResource("1_p87y2")
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=614023477]
 z_index = 5
 anchors_preset = 8
 anchor_left = 0.5
@@ -30,15 +30,15 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Label"]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Label" unique_id=442361374]
 stream = ExtResource("2_tx02i")
 volume_db = -25.0
 
-[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Label"]
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Label" unique_id=1162595136]
 stream = ExtResource("3_efyyk")
 volume_db = -25.0
 
-[node name="Label2" type="Label" parent="."]
+[node name="Label2" type="Label" parent="." unique_id=409066195]
 modulate = Color(0.729412, 0.219608, 0.8, 1)
 anchors_preset = 7
 anchor_left = 0.5
@@ -57,25 +57,25 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Label2"]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Label2" unique_id=1770353804]
 stream = ExtResource("3_hq3ta")
 volume_db = -15.0
 
-[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Label2"]
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Label2" unique_id=998494396]
 stream = ExtResource("4_o26uh")
 volume_db = -15.0
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1723701646]
 zoom = Vector2(1.5, 1.5)
 
-[node name="Button" type="Button" parent="."]
+[node name="Button" type="Button" parent="." unique_id=1143572694]
 offset_left = -360.0
 offset_top = 144.0
 offset_right = -280.0
 offset_bottom = 176.0
 text = "RESET"
 
-[node name="Button2" type="Button" parent="."]
+[node name="Button2" type="Button" parent="." unique_id=1429360179]
 offset_left = -360.0
 offset_top = -184.0
 offset_right = -280.0

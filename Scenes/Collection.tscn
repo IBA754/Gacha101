@@ -1,13 +1,13 @@
-[gd_scene load_steps=3 format=3 uid="uid://q3k144ggqi7m"]
+[gd_scene format=3 uid="uid://q3k144ggqi7m"]
 
-[ext_resource type="Script" path="res://Scenes/collection.gd" id="1_oayd3"]
+[ext_resource type="Script" uid="uid://bcs2o2a6yqunt" path="res://Scenes/collection.gd" id="1_oayd3"]
 [ext_resource type="PackedScene" uid="uid://c6b1aqn7pggt" path="res://Scenes/item.tscn" id="2_pptfp"]
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=18462319]
 script = ExtResource("1_oayd3")
 scene = ExtResource("2_pptfp")
 
-[node name="ScrollContainer" type="ScrollContainer" parent="."]
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=725519785]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -22,17 +22,17 @@ grow_vertical = 2
 follow_focus = true
 horizontal_scroll_mode = 0
 
-[node name="GridContainer" type="GridContainer" parent="ScrollContainer"]
+[node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=613326844]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 columns = 5
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1424098572]
 position = Vector2(6, 2)
 zoom = Vector2(1.5, 1.5)
 
-[node name="Button" type="Button" parent="."]
+[node name="Button" type="Button" parent="." unique_id=1455577660]
 offset_left = -360.0
 offset_top = -192.0
 offset_right = -240.0
@@ -40,7 +40,7 @@ offset_bottom = -144.0
 pivot_offset = Vector2(40, 20)
 text = "Back"
 
-[node name="ProgressBar" type="ProgressBar" parent="."]
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1688305681]
 offset_left = -360.0
 offset_top = 8.0
 offset_right = -236.0
@@ -48,7 +48,7 @@ offset_bottom = 35.0
 max_value = 47.0
 step = 1.0
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=329701632]
 offset_left = -360.0
 offset_top = -32.0
 offset_right = -240.0
